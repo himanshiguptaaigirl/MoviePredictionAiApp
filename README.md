@@ -81,14 +81,12 @@ Movie Recommendation/
 ├── requirements.txt                    Python dependencies
 ├── README.md                           This file
 ├── Movie_Recommendation_System.ipynb   Original exploratory notebook
-├── src/
-│   ├── config.py                       Paths, feature list, tunable constants
-│   ├── data_loader.py                  Loading, imputation, feature fusion
-│   ├── recommender.py                  TF-IDF, cosine similarity, ranking
-│   ├── main.py                         Command-line interface
-│   └── evaluate.py                     Offline evaluation suite
-└── docs/
-    └── Movie_Recommendation_System_Project_Report.docx
+└── src/
+    ├── config.py                       Paths, feature list, tunable constants
+    ├── data_loader.py                  Loading, imputation, feature fusion
+    ├── recommender.py                  TF-IDF, cosine similarity, ranking
+    ├── main.py                         Command-line interface
+    └── evaluate.py                     Offline evaluation suite
 ```
 
 ## Results
